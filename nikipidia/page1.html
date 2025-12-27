@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>nikipedia</title>
+</head>
+<style>
+    .pagination{
+        text-align: center;       
+    }
+    .pagination a{
+         color: black;
+         text-decoration: none;
+         padding: 8px 15px;
+         display: inline-block;
+    }
+    .pagination a.active{
+        background-color: hsl(180, 97%, 85%);
+        font-weight: bold;
+        border-radius: 10px;
+    }
+    .pagination a:hover:not(.active){
+        background-color: antiquewhite;
+    }
+    header{
+        background-color: hsl(137, 76%, 85%);
+        border-radius: 10px;
+    }
+    h1{
+        text-align: center;
+    }
+    body{
+        background-color: rgb(253, 219, 174);
+    }
+</style>
+<body>
+    <header >
+    <h1 id="pv"> page #1</h1>
+    </header>
+    <p>hoh</p>
+
+    <div class="pagination">
+    <a href="page1.html"><</a>
+    <a href="page1.html" class="active">1</a>
+    <a href="page2.html">2</a>
+    <a href="page3.html">3</a>
+    <a href="page4.html">4</a>
+    <a href="page5.html">5</a>
+    <a href="page2.html">></a>
+
+    </div>
+</body>
+</html>
